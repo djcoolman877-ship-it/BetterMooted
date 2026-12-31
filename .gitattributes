@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+desktop/src/app-preload.js linguist-generated=true
+desktop/Midnight-Ocean.html linguist-generated=true
+mobile/assets/* linguist-generated=true
+docs/*.svg linguist-generated=true
